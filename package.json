@@ -1,0 +1,16 @@
+{
+  "name": "claude-chat",
+  "version": "1.0.0",
+  "description": "Claude API 기반 클로드 챗봇 웹앱",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.115.0"
+  }
+}
